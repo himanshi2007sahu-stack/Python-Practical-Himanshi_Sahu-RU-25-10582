@@ -15,9 +15,13 @@ Python-Practical-Himanshi_Sahu-RU-25-10582
 | Unit | Topics | Questions Attempted |
 
 | Unit 1 | Python Fundamentals, Strings & Tuples | Q1.1, Q1.3 |
+
 | Unit 2 | Collections, Modules & Functions | Q2.1, Q2.2 |
+
 | Unit 3 | Object-Oriented Programming | Q3.1, Q3.2 |
+
 | Unit 4 | File Handling & NumPy | Q4.2, Q4.3 |
+
 | Unit 5 | Pandas & Matplotlib | Q5.1, Q5.2 |
 
 ## Technologies and Libraries Used
